@@ -1,0 +1,13 @@
+[package]
+name = "trustportidentity-identity"
+version = "1.0.0"
+edition = "2021"
+description = "Official TrustPort Identity OAuth2/OIDC & SSO SDK for Rust"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+base64 = "0.22"
+getrandom = "0.2"
+sha2 = "0.10"
+url = "2"
